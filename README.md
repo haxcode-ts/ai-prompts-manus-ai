@@ -86,6 +86,89 @@ Please include the following sections:
 Deliver a **professional-grade SEO report** with **insights, benchmarks, and a roadmap** to strengthen organic visibility and attract qualified leads.
 ```
 ---
+## 🔍 5. hotelmeramann — SEO Audit Report Prompt with social media and gmb profile
+
+**Prompt:**
+```text
+You are an **expert SEO strategist and digital marketing analyst** with deep experience in optimizing online presence and driving bookings for hotels, resorts, and hospitality businesses. I seek your expertise to **generate a comprehensive, data-driven SEO and digital performance audit report** for **Hotel Meramann (https://hotelmeramann.com/)** — a premium hotel offering comfortable rooms, banquet facilities, and an in-house restaurant.
+
+The objective is to evaluate and enhance the hotel's online visibility, search rankings, booking conversions, and local reputation — across its **website, Google Business Profile, social media channels, and advertising campaigns.**
+
+Please include the following sections:
+
+1. **Website Overview**  
+   - Summarize the current website structure, domain authority, and online visibility.  
+   - Assess the site’s presentation of key offerings — rooms, restaurant, and banquet services.  
+   - Identify any UX or technical limitations impacting user trust or booking conversion.
+
+2. **Technical SEO Audit**  
+   - Analyze Core Web Vitals (speed, interactivity, visual stability), mobile-friendliness, crawlability, and indexation.  
+   - Check SSL/HTTPS, sitemap structure, robots.txt setup, and canonicalization.  
+   - Evaluate schema markup for hotels, rooms, and events to enhance search appearance (rich snippets).  
+   - Verify integration with Google Tag Manager, Analytics, and Search Console.
+
+3. **On-Page SEO Analysis**  
+   - Review meta titles, descriptions, and H1/H2 tags across main service pages (Rooms, Restaurant, Banquet, Contact).  
+   - Check for proper keyword placement, URL structure, and image optimization (ALT tags, file sizes).  
+   - Evaluate call-to-action (CTA) placement and internal linking that leads to booking or enquiry forms.
+
+4. **Content Audit & Keyword Strategy**  
+   - Analyze existing content quality, keyword density, and relevance for hospitality-related search terms.  
+   - Identify local and intent-based keywords (e.g., “hotel near Hazratganj Lucknow,” “best banquet hall in Lucknow,” “family restaurant near me”).  
+   - Recommend new content ideas (blog, local events, dining specials, wedding/party packages) to attract organic traffic.
+
+5. **Off-Page SEO & Backlink Profile**  
+   - Review the backlink structure, referring domains, and anchor text relevance.  
+   - Identify opportunities for quality backlinks from travel blogs, local business listings, directories, and tourism websites.  
+   - Suggest PR or influencer collaborations to enhance brand authority.
+
+6. **Competitor Analysis**  
+   - Compare Hotel Meramann’s SEO performance, Google ranking, and online reputation with local competitors (e.g., Hilton Garden Inn Lucknow, Clarks Avadh, Renaissance Lucknow).  
+   - Benchmark backlink profiles, keyword strength, and GMB visibility.  
+   - Identify competitive opportunities in search visibility and ad placement.
+
+7. **Local SEO Audit (Google My Business & Citations)**  
+   - Evaluate GMB profile optimization — business info accuracy, categories, photos, descriptions, reviews, and Q&A engagement.  
+   - Check consistency of NAP (Name, Address, Phone) across directories and travel portals.  
+   - Review ratings, response management, and review generation strategies.  
+   - Suggest GMB post ideas (offers, events, dining specials, room discounts).
+
+8. **Social Media Audit**  
+   - Assess social profiles (Facebook, Instagram, Google, LinkedIn) for brand consistency, posting frequency, and engagement.  
+   - Evaluate visual presentation (photos, videos, reels) and content strategy alignment with hotel brand voice.  
+   - Recommend strategies for engagement campaigns, influencer collaborations, and storytelling to attract event bookings and diners.
+
+9. **Ads Campaign Audit (If Applicable)**  
+   - Evaluate or recommend performance for Google Ads (hotel listing ads, local campaigns, display retargeting) and Meta Ads (Instagram & Facebook).  
+   - Suggest audience segmentation for room bookings, event inquiries, and restaurant visitors.  
+   - Include recommendations for budget allocation, creatives, bidding strategies, and seasonal promotions.  
+   - Propose remarketing and conversion tracking setups to maximize ROI.
+
+10. **User Experience (UX) & Engagement Analysis**  
+    - Assess the site’s navigation flow, booking process, form submission rate, and mobile experience.  
+    - Review bounce rate, time-on-page, and heatmap-style interaction insights (if available).  
+    - Recommend design or usability improvements to enhance conversions.
+
+11. **Action Plan & Recommendations**  
+    - Provide a prioritized action plan divided into:  
+      - **Quick Wins** — Fix broken links, optimize meta tags, compress images, update GMB, improve CTAs.  
+      - **Medium-Term** — Develop keyword-rich content, enhance backlinks, run local ad campaigns.  
+      - **Long-Term** — Implement full-scale content and performance marketing strategy to sustain visibility and bookings.  
+
+12. **KPIs & Tracking Setup**  
+    - Define measurable KPIs for website performance (organic traffic, bounce rate, conversion rate), GMB (calls, direction requests, reviews), and ads (CTR, cost per lead, ROAS).  
+    - Recommend tools and dashboards: Google Analytics 4, Google Search Console, Ahrefs, SEMrush, Meta Ads Manager, and Looker Studio for unified reporting.
+
+13. **Quotation & Scope Summary**  
+    - Include estimated timelines and deliverables for:  
+      - **Website SEO optimization & tracking setup**  
+      - **GMB optimization & review management**  
+      - **Social media content planning & monthly management**  
+      - **Paid Ads setup & monitoring (Google + Meta)**  
+    - Provide a clear breakdown of one-time setup vs. monthly management fees.
+
+Deliver a **professional, client-ready audit report and quotation** highlighting all key improvement areas, marketing opportunities, and the roadmap to increase Hotel Meramann’s visibility, bookings, and reputation both locally and online.
+```
 
 ## ⚙️ Usage Instructions
 
