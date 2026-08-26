@@ -64,6 +64,17 @@ product_sku,customer_name,customer_email,review_title,review_detail,rating,statu
 * Do not attribute reviews to real identifiable people.
 * These reviews are **synthetic data for testing/demo purposes**.
 
+## Date Randomization Rules
+* Every review must receive a randomly generated date between the Start Date and End Date, inclusive.
+* Do not assign dates sequentially or use the same date repeatedly unless naturally required by the number of reviews.
+* Randomize dates across the entire requested date range rather than clustering all reviews around the Start Date or End Date.
+* Use a realistic distribution of review dates, with different months, days, and years represented where the date range permits.
+* Avoid obvious patterns such as evenly spaced dates or repeating date intervals.
+* The same date may occur occasionally, but dates should generally be varied.
+* Ensure every generated date falls within the specified Start Date and End Date.
+* Format dates consistently as YYYY-MM-DD.
+* If a Start Date or End Date is not provided, ask the user for it before generating the CSV.
+
 ## CSV Requirements
 
 * Output **valid CSV only**.
