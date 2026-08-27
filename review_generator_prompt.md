@@ -34,7 +34,7 @@ product_sku,customer_name,customer_email,review_title,review_detail,rating,statu
 ## Review Generation Rules
 
 * Generate exactly the requested number of reviews.
-* Do not use test, example, dummy etc. type of keywords.
+* Do not use test, example, dummy, review, or any fake keywords, which make it fake or unreal.
 * Make every review **unique, natural, and believable**.
 * Use realistic names appropriate to the selected country.
 * Use realistic **synthetic email addresses**; do not use real people's email addresses.
